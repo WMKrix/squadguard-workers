@@ -1,1 +1,0 @@
-# squadguard-workers
