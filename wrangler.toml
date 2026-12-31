@@ -1,7 +1,7 @@
-name = "durak-worker"
+name = "squadguard-worker"
 workers_dev = true
 main = "worker.js"
-compatibility_date = "2024-12-01"
+compatibility_date = "2027-01-01"
 
 [[durable_objects.bindings]]
 name = "ROOMS"
