@@ -1,13 +1,8 @@
 name = "squadguard-worker"
 workers_dev = true
 main = "worker.js"
-compatibility_date = "2027-01-01"
+compatibility_date = "2026-12-01"
 
-[[durable_objects.bindings]]
-name = "ROOMS"
-class_name = "GameRoom"
-
-[[migrations]]
-tag = "v1"
-new_sqlite_classes = ["GameRoom"]
-
+[[kv_namespaces]]
+binding = "GAME_SAVES"
+id = "08f8bc3f584b406085eceedc1cb43ec4"
